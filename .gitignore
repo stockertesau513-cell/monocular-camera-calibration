@@ -1,0 +1,34 @@
+# CMake build files
+/build-linux/
+/build/
+
+# Source code backups
+/*_ok.cpp
+
+# Downloaded calibration images
+/left*.jpg
+
+# Generated images
+/corners.jpg
+/undistorted.jpg
+/comparison.jpg
+/detected/
+
+# Holdout experiment workspace
+/holdout_left14/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor temporary files
+*.swp
+*~
+
+# Generated experiment results in root directory
+/calibration.yaml
+/calibration_result.txt
+/reprojection_errors.csv
+/reprojection_errors.png
+/measurement_errors.csv
+/measurement_heatmap.png

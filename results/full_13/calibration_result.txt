@@ -1,0 +1,26 @@
+left01.jpg : USED (54 corners)
+left02.jpg : USED (54 corners)
+left03.jpg : USED (54 corners)
+left04.jpg : USED (54 corners)
+left05.jpg : USED (54 corners)
+left06.jpg : USED (54 corners)
+left07.jpg : USED (54 corners)
+left08.jpg : USED (54 corners)
+left09.jpg : USED (54 corners)
+left11.jpg : USED (54 corners)
+left12.jpg : USED (54 corners)
+left13.jpg : USED (54 corners)
+left14.jpg : USED (54 corners)
+
+========== Calibration Result ==========
+Valid images: 13
+Image size: 640 x 480
+RMS reprojection error: 0.229718
+
+Camera matrix K =
+[532.4794113534101, 0, 341.9974874663303;
+ 0, 532.4387980871968, 232.8680335300356;
+ 0, 0, 1]
+
+Distortion coefficients D =
+[-0.3069665433424553, 0.1576654632331647, 0.0008617640720213165, 0.0003327904648002434, -0.03483200596191256]
